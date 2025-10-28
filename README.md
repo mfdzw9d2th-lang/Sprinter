@@ -1,0 +1,2 @@
+# Sprinter
+Tracks sprint times
